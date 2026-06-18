@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: whitesmoke;
+    color: black;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+section {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid gray;
+}
+
+input,
+button {
+    padding: 10px;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#answers button {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+#answers button:hover {
+    transform: scale(1.03);
+}
+
+#status,
+#messageText {
+    font-weight: bold;
+}
+
+@media (max-width: 760px) {
+    main {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

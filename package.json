@@ -1,0 +1,21 @@
+{
+  "name": "trivia-quiz",
+  "version": "1.0.0",
+  "description": "Um jogo de Quiz simples para aprender WebSocket com Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "websocket",
+    "quiz"
+  ],
+  "author": "Emerson Okemoto",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
